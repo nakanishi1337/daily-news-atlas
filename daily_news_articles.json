@@ -1,5 +1,229 @@
 [
   {
+    "title": "Tokyo's Akihabara Gets Solar-Powered Trash Cans",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-15T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/tokyos-akihabara-gets-solar-powered-trash-cans/OeRvqN45EfGh2QsXGTCHSg"
+  },
+  {
+    "title": "Survey Finds How Holiday Hosting Causes Stress",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-15T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/survey-finds-how-holiday-hosting-causes-stress/BynTMN0yEfGpBx8Vj3l4qw"
+  },
+  {
+    "title": "Pink Noise Brings Better Brain-Protecting Sleep",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-15T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/pink-noise-brings-better-brain-protecting-sleep/du0w1t0oEfGwmHd6sZNrmg"
+  },
+  {
+    "title": "Japan's Teachers Struggling with Workloads",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-15T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/japans-teachers-struggling-with-workloads/0-WqUNRCEfG-tntmqAkxOQ"
+  },
+  {
+    "title": "UK Job Satisfaction Is at an All-Time Low",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-14T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/uk-job-satisfaction-is-at-an-all-time-low/UT4IstekEfGyFUeijXi16w"
+  },
+  {
+    "title": "Shichi-Go-San: Japan's Special Day for Children",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-14T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/shichi-go-san-japans-special-day-for-children/JgrEVNcjEfGRP_9OrzMvNA"
+  },
+  {
+    "title": "How Dogs Could Help Japan Save $1 Billion a Year",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-14T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/how-dogs-could-help-japan-save-1-billion-a-year/N80gutn4EfGWdCc_KiSSnA"
+  },
+  {
+    "title": "AI Boom Pushes China's Trade Surplus Past $1 Trillion",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-14T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/ai-boom-pushes-chinas-trade-surplus-past-1-trillion/tdR5oN6sEfGIL1tyzeYStA"
+  },
+  {
+    "title": "Zelda Remake Becomes Switch 2's Fastest-Selling Game",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-13T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/zelda-remake-becomes-switch-2s-fastest-selling-game/SCTQpt6zEfGgFRfi2ETq_w"
+  },
+  {
+    "title": "Housing and Pay Protests Sweep Major Spanish Cities",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-13T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/housing-and-pay-protests-sweep-major-spanish-cities/twT4Dt7ZEfG95p-a2PZFWA"
+  },
+  {
+    "title": "Cyclists in Japan Receive 16,000 'Blue Tickets' in 6 Months",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-13T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/cyclists-in-japan-receive-16000-blue-tickets-in-6-months/YMGMCtxKEfGRjpf-LHhAlA"
+  },
+  {
+    "title": "Beijing's Palace Museum Named World's Most Visited",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-13T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/beijings-palace-museum-named-worlds-most-visited/yteDqNiXEfGtfAsR9AucAQ"
+  },
+  {
+    "title": "Toyota to Assemble and Sell Kei Trucks in US",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-12T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/toyota-to-assemble-and-sell-kei-trucks-in-us/hXZLyt5xEfGDYrcezJ7UpA"
+  },
+  {
+    "title": "Tokyo Named World's Fourth Safest City to Visit",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-12T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/tokyo-named-worlds-fourth-safest-city-to-visit/epfIaNgoEfGadGdcPyXndA"
+  },
+  {
+    "title": "Paper Straws May Be Worse for Environment than Plastic",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-12T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/paper-straws-may-be-worse-for-environment-than-plastic/hVGPFNMAEfGcsONswtDrEQ"
+  },
+  {
+    "title": "Japan's New Vending Machines Make Fresh Matcha",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-12T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/japans-new-vending-machines-make-fresh-matcha/Du3e-N0VEfG9AqsCY_LU3g"
+  },
+  {
+    "title": "Fruit and Vegetable Scraps Could Boost Health — Study",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-12T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/fruit-and-vegetable-scraps-could-boost-health-study/WATCjNirEfGSH2dgNs80aQ"
+  },
+  {
+    "title": "Too Good to Eat: Meet the Artist Who Knits Food",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-11T17:19:31.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/too-good-to-eat-meet-the-artist-who-knits-food/KVfvLtbxEfGqzFfgYCuorA"
+  },
+  {
+    "title": "80% of People Have 'Laundry Anxiety'",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-11T17:19:31.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/80-of-people-have-laundry-anxiety/6wrN7tnzEfGQ4o_HVWjabQ"
+  },
+  {
+    "title": "Nvidia Investigates CEO's Affair with Alleged Chinese Spy",
+    "level": 9,
+    "difficulty": "Proficient",
+    "published_at": "2026-11-11T17:18:13.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/nvidia-investigates-ceos-affair-with-alleged-chinese-spy/nPN0Tt3MEfGbgJ_xVARFcw"
+  },
+  {
+    "title": "DNA Study Tracks English Language's Ancient Origins",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-11T17:18:13.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/dna-study-tracks-english-languages-ancient-origins/Ut_2ftloEfGM9L9WLDYFow"
+  },
+  {
+    "title": "Concerts Are Inspiring Travel Across Asia",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-11T17:18:13.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/concerts-are-inspiring-travel-across-asia/tSb9WtnbEfG1TKOTiW1Jkg"
+  },
+  {
+    "title": "Why Does Japan Have So Many Commemorative Days?",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-10T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/why-does-japan-have-so-many-commemorative-days/OzSNVsyrEfGjpeOK7ps3Bw"
+  },
+  {
+    "title": "Want to Sound More Confident? Raise Your Eyebrows!",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-10T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/want-to-sound-more-confident-raise-your-eyebrows/QOVE0tJhEfGJ0aN16BGHiw"
+  },
+  {
+    "title": "One in Four Teens Not Getting Enough Exercise",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-10T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/one-in-four-teens-not-getting-enough-exercise/noYAJNmoEfG73UNFP1C_bg"
+  },
+  {
+    "title": "Italian Chef Fired for Refusing to Make Pineapple Pizza",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-10T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/italian-chef-fired-for-refusing-to-make-pineapple-pizza/z8EPENkeEfGQiY9lUALVkg"
+  },
+  {
+    "title": "Drinking Wine Has Lower Death Risk than Beer, Spirits",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-10T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/drinking-wine-has-lower-death-risk-than-beer-spirits/uj-tftevEfG3aQ9TqN6QLA"
+  },
+  {
+    "title": "Why Cold Showers Are Good for You and the Planet",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-09T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/why-cold-showers-are-good-for-you-and-the-planet/KOBhZtf1EfGc6aMrJ_26Tg"
+  },
+  {
+    "title": "Many Americans 'Work Remotely' from the Office",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-09T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/many-americans-work-remotely-from-the-office/hZrYHthAEfGA7Gf8kAvs8w"
+  },
+  {
+    "title": "Godzilla Minus Zero Breaks Box Office Record",
+    "level": 9,
+    "difficulty": "Proficient",
+    "published_at": "2026-11-09T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/godzilla-minus-zero-breaks-box-office-record/mJQpINw3EfG6vdemA6q9WQ"
+  },
+  {
+    "title": "First Cafe Opens at Tokyo's Imperial Palace",
+    "level": 4,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-09T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/first-cafe-opens-at-tokyos-imperial-palace/Vp5DSNk1EfGqWrM5PhvmPg"
+  },
+  {
+    "title": "'6-to-1' Shopping Method Could Help You Save Money",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-09T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/6-to-1-shopping-method-could-help-you-save-money/-VTq2NI3EfGMxaNUVALb_Q"
+  },
+  {
     "title": "Healthier Salt Could Save Millions of Lives",
     "level": 8,
     "difficulty": "Advanced",
