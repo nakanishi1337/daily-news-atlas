@@ -1,5 +1,229 @@
 [
   {
+    "title": "Japan's School Costs Rise as Subsidies Not Enough",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-22T17:32:10.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/japans-school-costs-rise-as-subsidies-not-enough/ie-QwNznEfGRq5NRL6Ckhw"
+  },
+  {
+    "title": "Cranberry Juice May Fight Tooth Decay — Study",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-22T17:31:39.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/cranberry-juice-may-fight-tooth-decay-study/fEUbzNlSEfGCVw-C34S6pQ"
+  },
+  {
+    "title": "1 in 4 South Korean High Schoolers Sleep Under 5 Hours",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-22T17:31:38.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/1-in-4-south-korean-high-schoolers-sleep-under-5-hours/qWnpKN9TEfG4BxvoL21qVg"
+  },
+  {
+    "title": "Venice Tops List of World's Quietest Cities",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-22T17:31:31.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/venice-tops-list-of-worlds-quietest-cities/a2MLtOIAEfGGOY98rxijRA"
+  },
+  {
+    "title": "Workplace Disputes Very Common in UK Companies",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-21T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/workplace-disputes-very-common-in-uk-companies/ZS526NilEfGikacyB6H8jQ"
+  },
+  {
+    "title": "Record Number of People Injured by Nara Deer",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-21T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/record-number-of-people-injured-by-nara-deer/1w384OPtEfG9H-N4HBZEFg"
+  },
+  {
+    "title": "Can Playing Music Make Children Smarter?",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-21T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/can-playing-music-make-children-smarter/F7yBXOPqEfGEaDdDiKGFgA"
+  },
+  {
+    "title": "Japan's Suica Penguin to Be Replaced by Rabbit",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-21T11:41:28.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/japans-suica-penguin-to-be-replaced-by-rabbit/jslmLOPoEfGE19O2uF_RpQ"
+  },
+  {
+    "title": "Trump, Xi and Putin Hold Historic Talks in China",
+    "level": 9,
+    "difficulty": "Proficient",
+    "published_at": "2026-11-20T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/trump-xi-and-putin-hold-historic-talks-in-china/yiXncOTLEfGYcLPyp2Z4Mw"
+  },
+  {
+    "title": "Travelers Value Sustainability — But Only If It's Cheap",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-20T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/travelers-value-sustainability-but-only-if-its-cheap/PtVLhtPLEfGHbssIKt8pZg"
+  },
+  {
+    "title": "Ichiran Releases At-Home Ramen Booth",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-20T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/ichiran-releases-at-home-ramen-booth/c_GUMOH2EfGkwLO0KslOvA"
+  },
+  {
+    "title": "Cats May Meow to Ask Us to Solve Their Problems",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-20T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/cats-may-meow-to-ask-us-to-solve-their-problems/uah7gN39EfGEA4__Nk8YRQ"
+  },
+  {
+    "title": "Weekly Park Visits Help Kids Both Socially and Emotionally",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-19T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/weekly-park-visits-help-kids-both-socially-and-emotionally/AnzMhOFvEfG5Zp8BG9xEIg"
+  },
+  {
+    "title": "Waymo Suspends Driverless Freeway Rides Across US",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-19T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/waymo-suspends-driverless-freeway-rides-across-us/_ZCZXOM7EfGjKn-NRLfNEg"
+  },
+  {
+    "title": "Others' Bad Behavior Can Make Ours Worse, Says Study",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-19T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/others-bad-behavior-can-make-ours-worse-says-study/8wLxNNcPEfGmC9uVrb-A1Q"
+  },
+  {
+    "title": "How Your Morning Mood May Affect Your Workday",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-19T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/how-your-morning-mood-may-affect-your-workday/FwPxPuIXEfGSNTsLPPz0mA"
+  },
+  {
+    "title": "Grand Theft Auto VI Released After 13-Year Wait",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-19T18:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/grand-theft-auto-vi-released-after-13-year-wait/USmxKuQJEfG_t5vKlmAdIw"
+  },
+  {
+    "title": "People Essential for Biodiversity in Rural Japan — Study",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-19T09:05:09.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/people-essential-for-biodiversity-in-rural-japan-study/MArgoNwpEfGw5u-BM_M2OQ"
+  },
+  {
+    "title": "Top Scorer on S. Korean Exam Admits to AI Cheating",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-19T09:04:12.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/top-scorer-on-s-korean-exam-admits-to-ai-cheating/uc1s2uLTEfGrV9MSet-cSQ"
+  },
+  {
+    "title": "The Average Traveler Forgets to Pack 3 Things — Survey",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-19T09:03:16.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/the-average-traveler-forgets-to-pack-3-things-survey/Si6OXt7XEfGcoc9bC3scsA"
+  },
+  {
+    "title": "Just 28% of Japanese Parents Want a Second Child",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-19T09:02:08.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/just-28-of-japanese-parents-want-a-second-child/lnfXzN9wEfGc0bffQkKqwA"
+  },
+  {
+    "title": "Americans Spend 67 Days a Year Feeling 'Half Present'",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-19T08:59:36.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/americans-spend-67-days-a-year-feeling-half-present/nsZHNt-aEfGTnq-74WxXvw"
+  },
+  {
+    "title": "Being an Entrepreneur Linked to Longer Lifespan",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-17T17:32:30.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/being-an-entrepreneur-linked-to-longer-lifespan/zVDHtM8CEfG4_qe2K1k5WA"
+  },
+  {
+    "title": "More than Half of People in Japan Use AI",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-17T17:32:27.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/more-than-half-of-people-in-japan-use-ai/k20vUt27EfGROE_Bz3ssQg"
+  },
+  {
+    "title": "New Tour Takes Visitors Inside Japan's Northern Alps",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-17T17:32:19.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/new-tour-takes-visitors-inside-japans-northern-alps/3cE1_OGfEfGMGfMCYWzqOg"
+  },
+  {
+    "title": "Robert Pattinson Named as Next James Bond",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-17T17:31:48.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/robert-pattinson-named-as-next-james-bond/XOT0YuJzEfG1mS-EU3iDVQ"
+  },
+  {
+    "title": "Kimjang: A Korean Winter Tradition",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-17T17:31:48.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/kimjang-a-korean-winter-tradition/stWCVMy4EfGoEbs2MutT_A"
+  },
+  {
+    "title": "43% of Workers Would Take a Pay Cut to Go Freelance",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-16T17:16:10.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/43-of-workers-would-take-a-pay-cut-to-go-freelance/5p-8MN1rEfG2278sFfJZ2A"
+  },
+  {
+    "title": "Singapore Airlines Plans 'Largest Double Bed in the Sky'",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-16T17:16:09.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/singapore-airlines-plans-largest-double-bed-in-the-sky/hBOoutz9EfGtnR-2SHB8mQ"
+  },
+  {
+    "title": "S. Koreans in Their 60s and 70s Don't Feel Old — Survey",
+    "level": 4,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-16T17:15:20.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/s-koreans-in-their-60s-and-70s-dont-feel-old-survey/ngWDZNR_EfGydpOMbOu4gw"
+  },
+  {
+    "title": "SpaceX Catches Starship Returning from Orbit for First Time",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-16T17:15:19.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/spacex-catches-starship-returning-from-orbit-for-first-time/C4qKguGwEfGGcVeq8vFujw"
+  },
+  {
+    "title": "Japan's Household Spending Fell 6.8% in September",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-16T17:15:19.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/japans-household-spending-fell-68-in-september/uKeaIN-AEfG9AbMO2sDF9Q"
+  },
+  {
     "title": "Tokyo's Akihabara Gets Solar-Powered Trash Cans",
     "level": 5,
     "difficulty": "Intermediate",
