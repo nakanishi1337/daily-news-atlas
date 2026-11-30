@@ -1,5 +1,229 @@
 [
   {
+    "title": "Too Much Sleep Linked with Risk of Early Death",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-29T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/too-much-sleep-linked-with-risk-of-early-death/U2jyFunWEfGmNO9JHy3lCw"
+  },
+  {
+    "title": "Post-Party Gossip More Fun than the Party, Americans Say",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-29T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/post-party-gossip-more-fun-than-the-party-americans-say/ump4JNxQEfGQmh_vMDCMxQ"
+  },
+  {
+    "title": "Many UK Workers Doing Side Hustles on Company Time",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-29T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/many-uk-workers-doing-side-hustles-on-company-time/QeHWfN6UEfGzvtuslRKjmg"
+  },
+  {
+    "title": "Kyoto Considers Higher Bus Prices for Tourists",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-29T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/kyoto-considers-higher-bus-prices-for-tourists/Db_tAOPrEfGSfk85J0lSUw"
+  },
+  {
+    "title": "More Young Men in Japan Are Wearing Make-up",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-28T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/more-young-men-in-japan-are-wearing-make-up/wm8lIOg-EfGM57_ULT1xdA"
+  },
+  {
+    "title": "Crows Can Make Decisions Twice as Fast as Humans",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-28T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/crows-can-make-decisions-twice-as-fast-as-humans/b-KkJuPtEfGVaOthrLIZFg"
+  },
+  {
+    "title": "Could GTA VI Give Miami Tourism a Boost?",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-28T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/could-gta-vi-give-miami-tourism-a-boost/ugCyhujkEfGa5LtBIfr7ew"
+  },
+  {
+    "title": "1 in 3 Americans Fake Skills to Get Ahead at Work",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-28T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/1-in-3-americans-fake-skills-to-get-ahead-at-work/kwre4tfVEfGAuOO73BcK7A"
+  },
+  {
+    "title": "Switching Dairy for Plants Risks Nutrient Deficiencies",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-27T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/switching-dairy-for-plants-risks-nutrient-deficiencies/c_1f0uLlEfGwnoNTenPvHw"
+  },
+  {
+    "title": "South Korea's Noodle Giants Fight for Global Sales",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-27T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/south-koreas-noodle-giants-fight-for-global-sales/HbglDuPtEfGdsM9ejxp00w"
+  },
+  {
+    "title": "Scientists Grow Potatoes in Moon Soil",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-27T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/scientists-grow-potatoes-in-moon-soil/6K6GgueOEfGK0KMSrp07_w"
+  },
+  {
+    "title": "Japan's English Proficiency Improves in Global Ranking",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-27T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/japans-english-proficiency-improves-in-global-ranking/0j_iwuTyEfG8nw-n0N17gg"
+  },
+  {
+    "title": "Think You're a Perfectionist? You're Probably Right!",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-26T17:07:49.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/think-youre-a-perfectionist-youre-probably-right/reNAXOhBEfGw6GNU4s0Diw"
+  },
+  {
+    "title": "How Locals Help Japan's Lighthouses Attract Tourists",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-26T17:07:49.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/how-locals-help-japans-lighthouses-attract-tourists/pUwoKOeDEfGbkRenSZgt6g"
+  },
+  {
+    "title": "US Data Centers Use as Much Energy as Some Countries",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-26T17:06:34.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/us-data-centers-use-as-much-energy-as-some-countries/u-LNuOUCEfG_L7OshBfqYQ"
+  },
+  {
+    "title": "Japan Considers New Tax on Electric Cars from 2028",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-26T17:06:34.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/japan-considers-new-tax-on-electric-cars-from-2028/ZB9bzufvEfGCoYs2Pzk2ZQ"
+  },
+  {
+    "title": "Americans Are Stressed and Asking AI for Help",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-26T17:06:34.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/americans-are-stressed-and-asking-ai-for-help/laVrYNI9EfGH6-f48n4RiA"
+  },
+  {
+    "title": "Why Small Acts of Kindness Can Make a Difference",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-25T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/why-small-acts-of-kindness-can-make-a-difference/Y0--NOPsEfGhbWcLKTzm9w"
+  },
+  {
+    "title": "South Korea to Survey Young K-Pop Stars on Rights",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-25T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/south-korea-to-survey-young-k-pop-stars-on-rights/Qs7bQORpEfGSn1cuQGOkZw"
+  },
+  {
+    "title": "Many US Teens Are Better with Money than Parents",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-25T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/many-us-teens-are-better-with-money-than-parents/dp2wuOKxEfGEp3OmbMsZCw"
+  },
+  {
+    "title": "Japan Comes Last in Global Workplace Happiness",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-25T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/japan-comes-last-in-global-workplace-happiness/Tl-V-N4GEfGYTv8J5n57NQ"
+  },
+  {
+    "title": "Americans' Thanksgiving Dinner Is Getting More Expensive",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-25T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/americans-thanksgiving-dinner-is-getting-more-expensive/l50y2ugeEfGlx-vcoajbVA"
+  },
+  {
+    "title": "TimeOut Names the World's 28 'Coolest' Streets",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-24T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/timeout-names-the-worlds-28-coolest-streets/GvDs3uRCEfGElUPM8dRRvQ"
+  },
+  {
+    "title": "Study Shows Where in Lungs Vapes' Toxic Metals Go",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-24T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/study-shows-where-in-lungs-vapes-toxic-metals-go/bozK1Nx3EfG491OsUXu_GQ"
+  },
+  {
+    "title": "Okinawa Celebrates Restoration of Shuri Castle",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-24T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/okinawa-celebrates-restoration-of-shuri-castle/i6I_EOc0EfGeTg8R4zDWtw"
+  },
+  {
+    "title": "Jensen Huang Reinstated as Nvidia CEO",
+    "level": 9,
+    "difficulty": "Proficient",
+    "published_at": "2026-11-24T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/jensen-huang-reinstated-as-nvidia-ceo/OOvrJuf4EfGQy7tn60ZxRQ"
+  },
+  {
+    "title": "Japan Plans to Make It Easier to Become a Teacher",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-24T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/japan-plans-to-make-it-easier-to-become-a-teacher/1xSRAuPqEfGVXZs_x2-Qqw"
+  },
+  {
+    "title": "Sushi Named the Top Japanese Food to Share Overseas",
+    "level": 4,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-23T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/sushi-named-the-top-japanese-food-to-share-overseas/45xKcOKjEfGSSyOL3uAN-Q"
+  },
+  {
+    "title": "Study Finds Greatest Predictors of Good Reading Skills",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-23T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/study-finds-greatest-predictors-of-good-reading-skills/M-hkJN0cEfGs0nvlWKVDOQ"
+  },
+  {
+    "title": "Sit-Stand Desks Improve Productivity, Study Finds",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-23T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/sit-stand-desks-improve-productivity-study-finds/uPVdRuK5EfGcx98vlw0cIA"
+  },
+  {
+    "title": "More Time in Light Could Reduce Dementia Risk",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-11-23T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/more-time-in-light-could-reduce-dementia-risk/8QGQtN76EfGNMHvbBMPw5w"
+  },
+  {
+    "title": "54% of Americans Use AI for Gift Ideas",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-11-23T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/54-of-americans-use-ai-for-gift-ideas/WIEHRuISEfGcPKONrKLY8w"
+  },
+  {
     "title": "Japan's School Costs Rise as Subsidies Not Enough",
     "level": 7,
     "difficulty": "Advanced",
