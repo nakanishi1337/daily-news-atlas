@@ -1,5 +1,229 @@
 [
   {
+    "title": "Teenage Boys Spend 37 Hours a Week Gaming",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-13T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/teenage-boys-spend-37-hours-a-week-gaming/c6hWqPQMEfGj5OfTMKdsWw"
+  },
+  {
+    "title": "Speaking More Languages May Keep Your Body Young",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-13T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/speaking-more-languages-may-keep-your-body-young/InhSYvMkEfGzSSs0Gm5LYw"
+  },
+  {
+    "title": "Gaslighting Common in American Workplaces, Survey Finds",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-13T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/gaslighting-common-in-american-workplaces-survey-finds/DZwpLPMfEfGkFAMOa2MF3Q"
+  },
+  {
+    "title": "Burger King Gets in on Japan's Christmas Chicken Tradition",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-13T17:00:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/burger-king-gets-in-on-japans-christmas-chicken-tradition/9R4UPPMAEfGvcWeGL4gKTw"
+  },
+  {
+    "title": "Japanese Calligraphy, Korean Paper Get UNESCO Listings",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-12T15:52:46.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/japanese-calligraphy-korean-paper-get-unesco-listings/DN3fLvJjEfGMbvd5RZ67Jw"
+  },
+  {
+    "title": "Nearly 1 in 4 Adults Around the World Meditate",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-12T15:52:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/nearly-1-in-4-adults-around-the-world-meditate/nlGXuvSPEfG0yf9KGV1Buw"
+  },
+  {
+    "title": "AI Project Recreates Memories at Risk of Being Lost",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-12T15:52:00.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/ai-project-recreates-memories-at-risk-of-being-lost/6cu3zudrEfGMZweM07EGeg"
+  },
+  {
+    "title": "1 Million South Koreans Visited Japan in October",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-12T15:51:59.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/1-million-south-koreans-visited-japan-in-october/Ynr3tPMrEfGcbQOILGAHCQ"
+  },
+  {
+    "title": "Japan's Number of High Earners More than Doubles",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-11T16:19:48.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/japans-number-of-high-earners-more-than-doubles/nffEXugREfG4l09PCarSNg"
+  },
+  {
+    "title": "Why Two Companies Rule Japan's Karaoke Industry",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-11T16:18:10.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/why-two-companies-rule-japans-karaoke-industry/XCL2gtoXEfGyXRfQp84AdA"
+  },
+  {
+    "title": "Earlier Social Media Use Linked with Lower Test Scores",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-11T16:18:10.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/earlier-social-media-use-linked-with-lower-test-scores/CloyIugvEfG6LZ9L-l0igw"
+  },
+  {
+    "title": "JR East Plans to Introduce Driverless Trains by 2035",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-11T16:18:09.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/jr-east-plans-to-introduce-driverless-trains-by-2035/5Fw3uPPJEfGmzn-bgJnWxg"
+  },
+  {
+    "title": "British Airways Launches Flights to Santa's Hometown",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-10T17:19:56.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/british-airways-launches-flights-to-santas-hometown/gNa4vvItEfGoHve2IuY8_A"
+  },
+  {
+    "title": "'Saku' and 'Himari' Top Japan's 2026 Baby Names",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-10T17:16:27.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/saku-and-himari-top-japans-2026-baby-names/4RqITvJbEfGllA-sXnPh8Q"
+  },
+  {
+    "title": "Software Failure Disrupts Flights Across Japan",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-10T17:15:09.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/software-failure-disrupts-flights-across-japan/CHjR2vSBEfGsYzedG53oeQ"
+  },
+  {
+    "title": "One in Five Americans Constantly Think About Food",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-10T17:15:09.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/one-in-five-americans-constantly-think-about-food/JrIaRtlFEfGfwuuf8L0UQg"
+  },
+  {
+    "title": "AI Could Create 19 Million Jobs by 2032 — Report",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-10T17:15:09.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/ai-could-create-19-million-jobs-by-2032-report/eV5x-PI3EfG1rk8trEHlQw"
+  },
+  {
+    "title": "Screen Time Top Reason Young Adults in Japan Lose Sleep",
+    "level": 5,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-09T16:26:15.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/screen-time-top-reason-young-adults-in-japan-lose-sleep/l5UO0O8HEfGWdZd5OVQZ0A"
+  },
+  {
+    "title": "Japan's Space Agency to Recruit New Astronauts",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-09T16:26:15.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/japans-space-agency-to-recruit-new-astronauts/C_TOePJpEfGj-h9uGF4_qg"
+  },
+  {
+    "title": "Record Number of Students Missing School in Japan",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-09T16:25:38.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/record-number-of-students-missing-school-in-japan/0eCHFOplEfGNwUvv4rantA"
+  },
+  {
+    "title": "French Restaurant Fined for Not Serving Free Water",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-09T16:25:38.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/french-restaurant-fined-for-not-serving-free-water/wwJ6tPMaEfGze1Ma5JJTyg"
+  },
+  {
+    "title": "Americans Will Trade Personal Data for Discounts",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-09T16:25:38.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/americans-will-trade-personal-data-for-discounts/7yYWoup2EfGTb0dbzdyzfw"
+  },
+  {
+    "title": "Takaichi Named World's Most Powerful Woman",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-08T16:42:29.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/takaichi-named-worlds-most-powerful-woman/rvmHbvL4EfGVpUMGbUO9QA"
+  },
+  {
+    "title": "AI Makes Direct Payments from Account in UK Test",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-08T16:41:35.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/ai-makes-direct-payments-from-account-in-uk-test/OXUULuzjEfGQIqsJ4jOowQ"
+  },
+  {
+    "title": "Japanese Workers Want 10 Hours Less Overtime",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-08T16:39:51.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/japanese-workers-want-10-hours-less-overtime/yzvJjOKBEfGeAhfKECX7CQ"
+  },
+  {
+    "title": "Why Too Much Exercise May Be Bad for Sleep",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-08T16:38:58.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/why-too-much-exercise-may-be-bad-for-sleep/Mnl08O2zEfGoc49cpoEvwQ"
+  },
+  {
+    "title": "6 in 10 Americans Admit to Having Financial Secrets",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-08T16:38:58.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/6-in-10-americans-admit-to-having-financial-secrets/P_g63NlXEfGfwpfcO4hilQ"
+  },
+  {
+    "title": "Table for One: The Growing Trend of Solo Dining",
+    "level": 7,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-07T16:26:55.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/table-for-one-the-growing-trend-of-solo-dining/sukv2O3FEfGJ3lvaktwC_Q"
+  },
+  {
+    "title": "Study Finds How Workaholics Affect Workplace Culture",
+    "level": 8,
+    "difficulty": "Advanced",
+    "published_at": "2026-12-07T16:26:54.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/study-finds-how-workaholics-affect-workplace-culture/k8J9jN26EfGS2Ef9qNAcZQ"
+  },
+  {
+    "title": "New Online Groups Help Strangers Pay Debts",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-07T16:26:18.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/new-online-groups-help-strangers-pay-debts/7hPXJOQvEfGdwA97QW1Izw"
+  },
+  {
+    "title": "Capsule Toy Sales Reaching New Heights in Japan",
+    "level": 4,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-07T16:26:16.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/capsule-toy-sales-reaching-new-heights-in-japan/zdtF1OzPEfGNvrcVH729Gg"
+  },
+  {
+    "title": "Finnish Airport Lets You Drop Your 'Emotional Baggage'",
+    "level": 6,
+    "difficulty": "Intermediate",
+    "published_at": "2026-12-07T16:26:14.000Z",
+    "url": "https://eikaiwa.dmm.com/app/daily-news/article/finnish-airport-lets-you-drop-your-emotional-baggage/TKKyju8aEfGBs3czsYxLGQ"
+  },
+  {
     "title": "Study Links Personality and Number of Children",
     "level": 8,
     "difficulty": "Advanced",
