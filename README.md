@@ -4,7 +4,7 @@
 
 「今日のレッスンは何について話そう？」と迷ったときに、1万3千件以上の記事を眺めて、話してみたい話題を見つけられます。
 
-**👉 https://nakanishi1337.github.io/daily-news-atlas/**
+**👉 https://daily-news-atlas.nakanishi1337.workers.dev/**
 
 ![Daily News Atlasの画面。左に検索条件、中央に記事マップ、右に記事詳細と類似記事](docs/screenshot.png)
 
@@ -69,7 +69,7 @@ daily_news_articles.json    収集した記事メタデータ
 scripts/build_map.py        embedding → タグ推定 → 地図座標 → 類似記事 → site/data/articles.json
 scripts/build.mjs           データの検証と dist/ へのコピー
 site/                       公開する静的サイト
-.github/workflows/          毎週の更新とGitHub Pagesへの公開
+.github/workflows/          毎週の更新（公開は Cloudflare Workers Builds）
 tests/                      Pythonの単体テストとPlaywrightのブラウザテスト
 ```
 
@@ -107,9 +107,9 @@ python3 collect_daily_news.py --all-pages --max-pages 3 --delay 1 --pretty \
 
 ### 自動更新と公開（GitHub Actions）
 
-`.github/workflows/update-site.yml` が毎週月曜 06:00 JST に、新着の取得 → `--incremental` → テスト・検証 → データのコミット → GitHub Pagesへの公開を行います。新着がなければコミットしません。`site/` を変更して main にpushした場合も公開されます。
+`.github/workflows/update-site.yml` が毎週月曜 06:00 JST に、新着の取得 → `--incremental` → テスト・検証 → データのコミットを行います。新着がなければコミットしません。公開は Cloudflare Workers Builds が行い、main への push（このデータのコミットも含む）ごとに `npm run build` → `npx wrangler deploy` で `dist/` を配ります。
 
-Actions → "Update articles and deploy" → Run workflow から手動でも実行できます。
+Actions → "Update articles" → Run workflow から手動でも実行できます。
 
 - `max_pages`：取得ページ数（更新が1か月以上止まっていた場合に増やす）
 - `full_rebuild`：地図全体を再計算する。新しいテーマの記事が大量に増えたときなどに、ときどき実行してください

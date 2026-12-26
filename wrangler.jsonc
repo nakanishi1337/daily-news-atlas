@@ -1,0 +1,16 @@
+// Cloudflare Workers の設定（静的アセットだけ。スクリプトはない）。
+// deploy は Cloudflare Workers Builds が main への push ごとに行う
+// （ビルドコマンド `npm run build` で dist/ を作り、`npx wrangler deploy`）。
+{
+  // Workers Builds では、ダッシュボードの Worker の名前とこの name が同じでないとビルドが失敗する
+  "name": "daily-news-atlas",
+  "compatibility_date": "2026-12-20",
+  "account_id": "08c8efdfcc36c1e5697c2ed7dacb2221",
+  // 誰でも見られる公開サイトなので workers.dev で配る。プレビューの URL は使わない
+  "workers_dev": true,
+  "preview_urls": false,
+  // npm run build が作る dist/（site/ を検証して写したもの）を配る
+  "assets": {
+    "directory": "./dist"
+  }
+}

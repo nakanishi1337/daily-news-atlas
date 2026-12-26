@@ -1,4 +1,4 @@
-name: Update articles and deploy
+name: Update articles
 
 on:
   schedule:
@@ -14,14 +14,11 @@ on:
         description: "Listing pages to fetch (54 articles each)"
         type: number
         default: 3
-  push:
-    branches: [main]
-    paths: ["site/**", "scripts/build.mjs"]
 
+# Deployment is done by Cloudflare Workers Builds on every push to main
+# (including the data commit below), so this workflow only updates the data.
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: update-site
@@ -29,7 +26,6 @@ concurrency:
 
 jobs:
   update:
-    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -100,30 +96,3 @@ jobs:
           git commit -m "Update articles (+${added})"
           git push
 
-  deploy:
-    needs: update
-    # Deploy after an update, or directly on pushes to main (update is skipped then).
-    if: ${{ !cancelled() && (needs.update.result == 'success' || needs.update.result == 'skipped') }}
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: main
-
-      - uses: actions/setup-node@v5
-        with:
-          node-version: 22
-
-      - run: npm run build
-
-      - uses: actions/configure-pages@v5
-
-      - uses: actions/upload-pages-artifact@v4
-        with:
-          path: dist
-
-      - id: deployment
-        uses: actions/deploy-pages@v4
